@@ -1,0 +1,13 @@
+{
+  "name": "Urban Animal AI Decision Support",
+  "description": "An AI-powered system for analyzing urban stray animal populations, identifying high-density zones, and determining resource needs through spatial and temporal data analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered population analysis",
+    "Spatial heatmapping",
+    "Temporal behavior tracking",
+    "Decision support logic"
+  ]
+}
